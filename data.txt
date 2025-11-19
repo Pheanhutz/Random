@@ -1,0 +1,2 @@
+user_id=your_user_id_here
+session_token=your_session_token_here
